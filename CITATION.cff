@@ -22,6 +22,7 @@ authors:
 license: MIT
 repository-code: "https://github.com/rscheng0707/precision-parallelism-gap"
 version: "1.0-icmlsc2027"
+doi: "10.5281/zenodo.25222808"
 keywords:
   - quantization
   - code generation

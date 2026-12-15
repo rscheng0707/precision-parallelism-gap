@@ -1,5 +1,7 @@
 # Supplementary materials: Precision-Sensitivity of the Parallelism Gap
 
+[![DOI](https://zenodo.org/badge/github/1497282266.svg)](https://doi.org/10.5281/zenodo.25222808)
+
 Code, prompts and data for the ICMLSC 2027 paper:
 
 > A. L. Alix, R. S. Cheng, J. A. Sabonsolin, J. H. J. C. Ortega.
@@ -87,4 +89,10 @@ Code (`code/`): MIT. Data and notes (`data/`, `notes/`): CC BY 4.0. See `LICENSE
 
 ## Citation
 
-See `CITATION.cff`, or cite the paper above together with this archive's DOI.
+Cite the paper above together with this archive:
+
+> A. L. Alix, R. S. Cheng, J. A. Sabonsolin, J. H. J. C. Ortega.
+> Supplementary materials for "Precision-Sensitivity of the Parallelism Gap".
+> Zenodo (2026). https://doi.org/10.5281/zenodo.25222808
+
+Machine-readable metadata is in `CITATION.cff`.
