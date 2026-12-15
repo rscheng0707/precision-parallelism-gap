@@ -1,0 +1,42 @@
+{
+  "upload_type": "software",
+  "title": "Supplementary materials for \"Precision-Sensitivity of the Parallelism Gap: Post-Training Quantization and OpenMP Code Generation in Small Language Models\"",
+  "creators": [
+    {
+      "name": "Alix, Abigail L.",
+      "affiliation": "FEU Institute of Technology, Manila, Philippines",
+      "orcid": "0000-0002-6357-4365"
+    },
+    {
+      "name": "Cheng, Reginald S.",
+      "affiliation": "FEU Institute of Technology, Manila, Philippines",
+      "orcid": "0009-0005-1617-2581"
+    },
+    {
+      "name": "Sabonsolin, Jeneffer A.",
+      "affiliation": "FEU Institute of Technology, Manila, Philippines",
+      "orcid": "0009-0006-4586-8892"
+    },
+    {
+      "name": "Ortega, John Heland Jasper C.",
+      "affiliation": "FEU Institute of Technology, Manila, Philippines",
+      "orcid": "0000-0001-7027-9439"
+    }
+  ],
+  "description": "<p>Code, the exact prompt wrapper and data for the ICMLSC 2027 paper <em>Precision-Sensitivity of the Parallelism Gap: Post-Training Quantization and OpenMP Code Generation in Small Language Models</em>.</p><p>Qwen2.5-Coder-7B-Instruct is evaluated at three GGUF quantization levels (Q8_0, Q5_K_M, Q4_K_M) on twenty stratified ParEval problems in matched serial and OpenMP variants: 1,200 completions, each compiled and validated against ParEval's own drivers and graded on a five-point scale (compile failure to race-free).</p><p><code>code/analyse.py</code> regenerates the paper's pass@1, parallelism-gap, hypothesis-test, self-consistency, divergence and minimum-detectable-effect results from the archived records in <code>data/</code>. ParEval itself is not redistributed.</p><p>Licensing is split: MIT for <code>code/</code>, CC BY 4.0 for <code>data/</code> and <code>notes/</code>. See LICENSE.</p>",
+  "access_right": "open",
+  "license": "mit",
+  "keywords": [
+    "quantization",
+    "post-training quantization",
+    "code generation",
+    "OpenMP",
+    "parallel programming",
+    "large language models",
+    "ParEval",
+    "benchmark design",
+    "ThreadSanitizer",
+    "reproducibility"
+  ],
+  "language": "eng"
+}

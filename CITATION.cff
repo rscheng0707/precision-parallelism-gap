@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite the paper and this archive."
+title: "Supplementary materials for \"Precision-Sensitivity of the Parallelism Gap: Post-Training Quantization and OpenMP Code Generation in Small Language Models\""
+type: software
+authors:
+  - family-names: Alix
+    given-names: Abigail L.
+    affiliation: "FEU Institute of Technology, Manila, Philippines"
+    orcid: "https://orcid.org/0000-0002-6357-4365"
+  - family-names: Cheng
+    given-names: Reginald S.
+    affiliation: "FEU Institute of Technology, Manila, Philippines"
+    orcid: "https://orcid.org/0009-0005-1617-2581"
+  - family-names: Sabonsolin
+    given-names: Jeneffer A.
+    affiliation: "FEU Institute of Technology, Manila, Philippines"
+    orcid: "https://orcid.org/0009-0006-4586-8892"
+  - family-names: Ortega
+    given-names: John Heland Jasper C.
+    affiliation: "FEU Institute of Technology, Manila, Philippines"
+    orcid: "https://orcid.org/0000-0001-7027-9439"
+license: MIT
+repository-code: "https://github.com/rscheng0707/precision-parallelism-gap"
+version: "1.0-icmlsc2027"
+keywords:
+  - quantization
+  - code generation
+  - OpenMP
+  - large language models
+  - benchmark design
+preferred-citation:
+  type: conference-paper
+  title: "Precision-Sensitivity of the Parallelism Gap: Post-Training Quantization and OpenMP Code Generation in Small Language Models"
+  authors:
+    - family-names: Alix
+      given-names: Abigail L.
+    - family-names: Cheng
+      given-names: Reginald S.
+    - family-names: Sabonsolin
+      given-names: Jeneffer A.
+    - family-names: Ortega
+      given-names: John Heland Jasper C.
+  conference:
+    name: "11th International Conference on Machine Learning and Soft Computing (ICMLSC 2027)"
+  publisher:
+    name: Springer
+  collection-title: "Communications in Computer and Information Science"
+  year: 2027

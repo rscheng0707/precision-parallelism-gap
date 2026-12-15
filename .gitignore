@@ -1,0 +1,6 @@
+code/results/
+__pycache__/
+*.pyc
+logs/
+desktop.ini
+_wsl_check/
